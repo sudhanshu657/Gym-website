@@ -13,8 +13,8 @@ const Footer = () => {
 
     <div className="footer-section">
       <h4>Contact</h4>
-      <p>Email: oberoisudhanshu215@gmail.com</p>
-      <p>Phone: +91 9864240668</p>
+      <p>Email: Gymkro@gmail.com</p>
+      <p>Phone: +91 568625222</p>
     </div>
 
     <div className="footer-section">
@@ -25,7 +25,7 @@ const Footer = () => {
   </div>
 
   <div className="footer-bottom">
-    © 2025 Sudhanshu Singh. All rights reserved.
+    © 2025 GymKaro. All rights reserved.
   </div>
 </footer>
 
